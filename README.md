@@ -14,6 +14,7 @@ A repository of teaching and presentation materials. Each item has its own folde
 
 | Type | Title | Content | Folder |
 |---|---|---|---|
+| Workshop | **QGIS for Historians and Humanities Researchers** | GIS foundations and step-by-step exercises: points, lines, polygons, buffers, external datasets, georeferencing and AI-assisted symbol extraction — **[Open slides](https://littlekg87.github.io/lecture/QGIS_workshop/)** | **[`QGIS_workshop/`](QGIS_workshop/)** |
 | Course | **K-MOOC Digital Humanities** | Text mining, text analysis, statistics, HGIS and network analysis, taught with the Geography Section of the *Sejong Sillok* | **[`2025_kmooc/`](2025_kmooc/)** |
 | Workshop | **Seoul National University AI Workshop** (2026.08.31.) | Slides for “Patterns in the Annals of the Joseon Dynasty as Read by AI” — **[Open ↗](https://littlekg87.github.io/lecture/2026_SeoulUnivWorkshop/)** | **[`2026_SeoulUnivWorkshop/`](2026_SeoulUnivWorkshop/)** |
 | Talk | **The 24th Hanyeon Forum · Institute of Hanmun Education, Dankook University** (2026.09.15.) | Slides for “From Searchable Sources to Askable Sources: Designing a RAG-Based Research Interface for the Annals of the Joseon Dynasty” — **[Open ↗](https://littlekg87.github.io/lecture/Asksillok_presentation/2026_HanyeonForum/)** | **[`Asksillok_presentation/2026_HanyeonForum/`](Asksillok_presentation/2026_HanyeonForum/)** |
@@ -78,6 +79,7 @@ Related research dataset → [Sejong_Sillok_Jiriji](https://github.com/littlekg8
 
 | 구분 | 제목 | 내용 | 폴더 |
 |---|---|---|---|
+| 워크숍 | **역사학·인문학 연구자를 위한 QGIS 2시간 실습** | GIS 기초 개념과 포인트·라인·폴리곤, 버퍼·중첩, 외부 자료, 지리참조, AI 진보 추출 · 실습 CSV와 한·영 README — **[발표 보기](https://littlekg87.github.io/lecture/QGIS_workshop/)** | **[`QGIS_workshop/`](QGIS_workshop/)** |
 | 강의 | **K-MOOC 디지털 인문학** | 『세종실록』 지리지로 배우는 텍스트마이닝 · 텍스트분석 · 통계분석 · HGIS · 네트워크 분석 | **[`2025_kmooc/`](2025_kmooc/)** |
 | 워크숍 | **서울대학교 AI 워크숍** (2026.08.31.) | 「AI가 읽어낸 조선왕조실록의 패턴들」 발표 슬라이드 — **[바로 보기 ↗](https://littlekg87.github.io/lecture/2026_SeoulUnivWorkshop/)** | **[`2026_SeoulUnivWorkshop/`](2026_SeoulUnivWorkshop/)** |
 | 발표 | **제24회 한연포럼 · 단국대학교 한문교육연구소** (2026.09.15.) | 「검색하는 사료에서 질문하는 사료로: 조선왕조실록 RAG 기반 연구 인터페이스 설계」 발표 슬라이드 — **[바로 보기 ↗](https://littlekg87.github.io/lecture/Asksillok_presentation/2026_HanyeonForum/)** | **[`Asksillok_presentation/2026_HanyeonForum/`](Asksillok_presentation/2026_HanyeonForum/)** |
