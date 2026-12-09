@@ -8,11 +8,11 @@
 
 | 장 | 내용 |
 |---|---|
-| [Ⅰ. 머리말](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p3) | 연구질문과 분석 대상 강좌 |
-| [Ⅱ. 역사학적 판단에 기초한 단계적 실습 모듈](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p6) | 데이터 스키마, 온톨로지, TEI 태깅에서 개별 방법론과 복합기술 실습까지 |
-| [Ⅲ. 자유주제 PBL에서 방법론 모듈의 선택과 재구성](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p15) | 자료 구성·분석 설계·적합성 검증, 학술포스터 제작 |
-| [Ⅳ. 맺음말](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p24) | 모듈 편성과 팀티칭, 프로젝트 공유·동료평가·공개 |
+| [Ⅰ. 머리말](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p4) | 연구질문과 분석 대상 강좌 |
+| [Ⅱ. 역사학적 판단에 기초한 단계적 실습 모듈](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p7) | 데이터 스키마, 온톨로지, TEI 태깅에서 개별 방법론과 복합기술 실습까지 |
+| [Ⅲ. 자유주제 PBL에서 방법론 모듈의 선택과 재구성](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p16) | 자료 구성·분석 설계·적합성 검증, 학술포스터 제작 |
+| [Ⅳ. 맺음말](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p25) | 모듈 편성과 팀티칭, 프로젝트 공유·동료평가·공개 |
 
-30쪽입니다. 방향키로 페이지를 넘기고 **전체 목차** 또는 **G**를 눌러 원하는 슬라이드로 이동할 수 있습니다. [HTML 파일](./index.html)을 내려받아 브라우저에서 열어도 됩니다.
+총 31쪽이며, [2쪽의 QR 코드](https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/#p2)로 발표자료를 공유할 수 있습니다. 방향키로 페이지를 넘기고 **전체 목차** 또는 **G**를 눌러 원하는 슬라이드로 이동할 수 있습니다. [HTML 파일](./index.html)을 내려받아 브라우저에서 열어도 됩니다.
 
 학생 포스터의 저작권은 제작 학생에게 있습니다. [학생 작품 전시와 이용 안내](https://github.com/littlekg87/Lecture_Archive) · [글꼴 고지](./FONT-NOTICE.txt) · [발표자 포트폴리오](https://kunslab.com)
