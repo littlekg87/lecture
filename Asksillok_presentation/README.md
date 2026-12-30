@@ -1,13 +1,16 @@
 # Ask Sillok 행사별 발표자료
 
-같은 Ask Sillok 프로젝트를 다룬 한연포럼·KOSSDA·율곡 발표자료를 한곳에서 관리합니다. 행사별 내용과 디자인은 각 하위 폴더에 보존합니다.
+같은 Ask Sillok 프로젝트를 다룬 한연포럼·KOSSDA·율곡·한국학중앙연구원 발표자료를 한곳에서 관리합니다. 행사별 내용과 디자인은 각 하위 폴더에 보존합니다.
 
 ```text
 Asksillok_presentation/
   2026_HanyeonForum/
   2026_KOSSDA/
   2026_Yulgok/
+  2026_AKS/
 ```
+
+한국학중앙연구원 공개발표 · [HTML](https://littlekg87.github.io/lecture/Asksillok_presentation/2026_AKS/) · [국문 PDF](https://littlekg87.github.io/lecture/Asksillok_presentation/2026_AKS/2026_AKS.pdf)
 
 각 행사 폴더가 유일한 원본입니다. 저장소 최상위에는 이전 행사 폴더를 두지 않습니다. GitHub Actions가 배포할 때만 이전 HTML 주소의 연결 페이지와 PDF 사본을 자동 생성합니다. 원본 PDF를 갱신하면 이전 PDF 주소도 함께 갱신됩니다. 이미 공유된 링크와 QR은 계속 작동하며, 현재 발표자료의 QR과 URL은 통합 폴더를 직접 가리킵니다.
 
@@ -32,6 +35,7 @@ This folder collects editions adapted for each event. The Yulgok edition include
 | 15 September 2026 | The 24th Hanyeon Forum | From Searchable Sources to Askable Sources | **[Open ↗](2026_HanyeonForum/)** |
 | 23 October 2026 | The 21st KOSSDA Data Fair | Can Historical Data and AI Converge? — Designing an AI Chatbot for the Annals of the Joseon Dynasty | **[KOSSDA ↗](https://littlekg87.github.io/lecture/Asksillok_presentation/2026_KOSSDA/)** |
 | 30 October 2026 | Yulgok Institute of Korean Studies (율곡국학진흥원) · Regional Data and Digital Archives in the Age of AI | Searchable to Askable Archive: RAG-based Annals of the Joseon Dynasty AI chat-bot Architecture | **[Yulgok ↗](https://littlekg87.github.io/lecture/Asksillok_presentation/2026_Yulgok/)** |
+| — | The Academy of Korean Studies | Can Historical Data and AI Converge? | [AKS](https://littlekg87.github.io/lecture/Asksillok_presentation/2026_AKS/) |
 
 Listing page: **[littlekg87.github.io/lecture/Asksillok_presentation/](https://littlekg87.github.io/lecture/Asksillok_presentation/)**
 
